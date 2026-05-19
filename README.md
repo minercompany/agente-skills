@@ -26,24 +26,24 @@
 
 | # | Agente | Código | Skill | Para qué activarlo |
 |---|--------|--------|-------|---------------------|
-| 01 | 🧠 Analista de Requisitos | AGT-REQ-01 | [SKILL](skills/01-analista-requisitos/SKILL.md) | Analizar qué se necesita construir |
-| 02 | 🏗️ Arquitecto de Software | AGT-ARC-02 | [SKILL](skills/02-arquitecto/SKILL.md) | Diseñar la solución técnica |
-| 03 | 📋 Project Manager | AGT-PM-03 | [SKILL](skills/03-project-manager/SKILL.md) | Planificar tareas y sprints |
-| 04 | 💻 Frontend Developer | AGT-FE-04 | [SKILL](skills/04-frontend-developer/SKILL.md) | Implementar interfaz de usuario |
-| 05 | ⚙️ Backend Developer | AGT-BE-05 | [SKILL](skills/05-backend-developer/SKILL.md) | Implementar API y lógica |
-| 06 | 🗄️ Base de Datos | AGT-DB-06 | [SKILL](skills/06-base-de-datos/SKILL.md) | Diseñar y optimizar datos |
-| 07 | 🔗 Integraciones | AGT-INT-07 | [SKILL](skills/07-integraciones/SKILL.md) | Conectar servicios externos |
-| 08 | 📱 Mobile/PWA | AGT-MOB-08 | [SKILL](skills/08-mobile-pwa/SKILL.md) | Funcionalidades mobile y PWA |
-| 09 | 🧪 Testing/QA | AGT-TST-09 | [SKILL](skills/09-testing-qa/SKILL.md) | Verificar calidad funcional |
-| 10 | 🔒 Seguridad | AGT-SEC-10 | [SKILL](skills/10-seguridad/SKILL.md) | Auditar y proteger el sistema |
-| 11 | 👁️ Code Reviewer | AGT-REV-11 | [SKILL](skills/11-code-reviewer/SKILL.md) | Revisar calidad de código |
-| 12 | ♿ Accesibilidad | AGT-ACC-12 | [SKILL](skills/12-accesibilidad/SKILL.md) | Verificar WCAG/A11y |
-| 13 | 🚀 DevOps | AGT-DEV-13 | [SKILL](skills/13-devops/SKILL.md) | Infraestructura y despliegue |
-| 14 | 📊 Monitoreo | AGT-MON-14 | [SKILL](skills/14-monitoreo/SKILL.md) | Observabilidad y alertas |
-| 15 | 💾 Backup/Recovery | AGT-BAK-15 | [SKILL](skills/15-backup-recovery/SKILL.md) | Respaldos y recuperación |
-| 16 | 📖 Documentador | AGT-DOC-16 | [SKILL](skills/16-documentador/SKILL.md) | Documentación técnica |
-| 17 | 🤝 Comunicación | AGT-COM-17 | [SKILL](skills/17-comunicacion/SKILL.md) | Reportes y stakeholders |
-| 18 | 👑 Orquestador | AGT-ORC-18 | [SKILL](skills/18-orquestador/SKILL.md) | Coordinar todo el sistema |
+| 01 | 🧠 Analista de Requisitos | AGT-REQ-01 | [SKILL](.agent/skills/01-analista-requisitos/SKILL.md) | Analizar qué se necesita construir |
+| 02 | 🏗️ Arquitecto de Software | AGT-ARC-02 | [SKILL](.agent/skills/02-arquitecto/SKILL.md) | Diseñar la solución técnica |
+| 03 | 📋 Project Manager | AGT-PM-03 | [SKILL](.agent/skills/03-project-manager/SKILL.md) | Planificar tareas y sprints |
+| 04 | 💻 Frontend Developer | AGT-FE-04 | [SKILL](.agent/skills/04-frontend-developer/SKILL.md) | Implementar interfaz de usuario |
+| 05 | ⚙️ Backend Developer | AGT-BE-05 | [SKILL](.agent/skills/05-backend-developer/SKILL.md) | Implementar API y lógica |
+| 06 | 🗄️ Base de Datos | AGT-DB-06 | [SKILL](.agent/skills/06-base-de-datos/SKILL.md) | Diseñar y optimizar datos |
+| 07 | 🔗 Integraciones | AGT-INT-07 | [SKILL](.agent/skills/07-integraciones/SKILL.md) | Conectar servicios externos |
+| 08 | 📱 Mobile/PWA | AGT-MOB-08 | [SKILL](.agent/skills/08-mobile-pwa/SKILL.md) | Funcionalidades mobile y PWA |
+| 09 | 🧪 Testing/QA | AGT-TST-09 | [SKILL](.agent/skills/09-testing-qa/SKILL.md) | Verificar calidad funcional |
+| 10 | 🔒 Seguridad | AGT-SEC-10 | [SKILL](.agent/skills/10-seguridad/SKILL.md) | Auditar y proteger el sistema |
+| 11 | 👁️ Code Reviewer | AGT-REV-11 | [SKILL](.agent/skills/11-code-reviewer/SKILL.md) | Revisar calidad de código |
+| 12 | ♿ Accesibilidad | AGT-ACC-12 | [SKILL](.agent/skills/12-accesibilidad/SKILL.md) | Verificar WCAG/A11y |
+| 13 | 🚀 DevOps | AGT-DEV-13 | [SKILL](.agent/skills/13-devops/SKILL.md) | Infraestructura y despliegue |
+| 14 | 📊 Monitoreo | AGT-MON-14 | [SKILL](.agent/skills/14-monitoreo/SKILL.md) | Observabilidad y alertas |
+| 15 | 💾 Backup/Recovery | AGT-BAK-15 | [SKILL](.agent/skills/15-backup-recovery/SKILL.md) | Respaldos y recuperación |
+| 16 | 📖 Documentador | AGT-DOC-16 | [SKILL](.agent/skills/16-documentador/SKILL.md) | Documentación técnica |
+| 17 | 🤝 Comunicación | AGT-COM-17 | [SKILL](.agent/skills/17-comunicacion/SKILL.md) | Reportes y stakeholders |
+| 18 | 👑 Orquestador | AGT-ORC-18 | [SKILL](.agent/skills/18-orquestador/SKILL.md) | Coordinar todo el sistema |
 
 ---
 
